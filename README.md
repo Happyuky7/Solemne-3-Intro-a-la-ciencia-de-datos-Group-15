@@ -5,7 +5,7 @@ en una campaña de depósitos a plazo. El modelo es una **regresión logística*
 balanceadas, umbral 0,509) entrenada con CRISP-DM sobre una muestra estratificada del 80 % del conjunto
 *Bank Marketing* (semilla = 15).
 
-- **Aplicación publicada:** [URL de la aplicación]
+- **Aplicación publicada:** https://bank-marketing-grupo15.streamlit.app/
 - **Datos:** Moro, S., Rita, P. & Cortez, P. (2012). *Bank Marketing* [Dataset]. UCI Machine Learning Repository.
   https://doi.org/10.24432/C5K306
 
