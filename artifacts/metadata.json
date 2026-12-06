@@ -1,0 +1,79 @@
+{
+  "grupo": 15,
+  "semilla": 15,
+  "modelo_elegido": "Regresión logística",
+  "hiperparametros": {
+    "C": 0.1,
+    "penalty": "l1"
+  },
+  "umbral": 0.5095027816511926,
+  "tasa_base_yes": 0.11698186241981863,
+  "n_muestra": 36168,
+  "n_train": 25317,
+  "n_test": 10851,
+  "metricas_test": {
+    "recall": 0.6107171000788022,
+    "precision": 0.27948070681572307,
+    "f1": 0.38347352795645717,
+    "roc_auc": 0.7690888928692967,
+    "pr_auc": 0.4027758688442903
+  },
+  "cumple": "cumple los tres criterios",
+  "tabla_comparativa": {
+    "Modelo": [
+      "Clase mayoritaria",
+      "Árbol prof. 3 (línea base)",
+      "Regresión logística",
+      "Gradient Boosting (HGB)"
+    ],
+    "Recall (sí)": [
+      0.0,
+      0.657,
+      0.611,
+      0.589
+    ],
+    "Precisión (sí)": [
+      0.0,
+      0.207,
+      0.279,
+      0.341
+    ],
+    "F1 (sí)": [
+      0.0,
+      0.315,
+      0.383,
+      0.432
+    ],
+    "ROC-AUC": [
+      0.5,
+      0.708,
+      0.769,
+      0.792
+    ],
+    "PR-AUC": [
+      0.117,
+      0.276,
+      0.403,
+      0.434
+    ],
+    "% clientes llamados": [
+      0.0,
+      37.167,
+      25.555,
+      20.201
+    ]
+  },
+  "hallazgo": "Llamando primero al 30 % de clientes con mayor probabilidad según el modelo se capta el 65 % de los suscriptores (tasa de éxito 25 % por llamada vs. 12 % al azar). Implicación: la campaña puede reducir llamadas a la mitad o menos manteniendo la mayoría de las suscripciones. Las señales más fuertes son el medio de contacto, el mes y el resultado de la campaña anterior (65 % de suscripción si fue un éxito).",
+  "validacion_temporal": {
+    "ROC-AUC": 0.691,
+    "Recall (sí)": 0.64,
+    "Precisión (sí)": 0.386,
+    "% sí entrenamiento": 5.8,
+    "% sí prueba": 25.5
+  },
+  "versiones": {
+    "python": "3.12.10",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.2"
+  }
+}

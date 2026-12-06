@@ -1,0 +1,7 @@
+# Dependencias adicionales para re-ejecutar el cuaderno
+-r requirements.txt
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter==1.1.1
+ipykernel==7.4.0
+nbconvert==7.17.2
